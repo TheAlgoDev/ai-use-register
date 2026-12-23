@@ -1,0 +1,8 @@
+- name: Draft assistant
+  impact: low
+  owner: Editorial
+  human_review: true
+- name: Eligibility recommendation
+  impact: high
+  owner: Operations
+  human_review: false
